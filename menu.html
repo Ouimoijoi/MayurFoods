@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Mayur Foods</title>
+  <meta name="description" content="A sample menu of Nepalese and Indian dishes for Mayur Foods in Alpharetta, Georgia. The final menu has not yet been decided.">
+  <meta name="theme-color" content="#0a3331">
+  <meta property="og:title" content="Menu | Mayur Foods">
+  <meta property="og:description" content="A sample menu of Nepalese and Indian dishes for Mayur Foods in Alpharetta, Georgia. The final menu has not yet been decided.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/menu-data.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER:START -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Mayur Foods, home">
+        <svg class="mark" viewBox="0 0 32 44" aria-hidden="true" focusable="false">
+          <ellipse cx="16" cy="22" rx="14" ry="20" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <ellipse cx="16" cy="22" rx="8.5" ry="12.5" fill="currentColor"/>
+          <ellipse cx="16" cy="22" rx="3.6" ry="5.8" fill="#6b1e2e"/>
+        </svg>
+        <span class="brand__name">Mayur<small>Foods</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="story.html">Our Story</a></li>
+          <li><a href="menu.html" aria-current="page">Menu</a></li>
+          <li><a href="sweets.html">Mayur Mithai</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- HEADER:END -->
+
+  <main id="main">
+
+    <!-- Opening -->
+    <section class="m-hero" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="grid">
+          <div class="m-hero__copy">
+            <h1 id="menu-title"><span>The</span><span>menu</span></h1>
+            <p class="lead">Nepalese and Indian dishes, cooked side by side.</p>
+          </div>
+          <aside class="m-notice" aria-label="About this menu">
+            <h2>This is a sample menu</h2>
+            <p>The dishes, descriptions and prices on this page are placeholders that show how the menu will look. The final menu has not been decided.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category navigation (built from js/menu-data.js) -->
+    <nav class="cat-nav" aria-label="Menu categories">
+      <ul id="cat-nav-list"></ul>
+    </nav>
+
+    <!-- Menu sections (built from js/menu-data.js) -->
+    <div id="menu-root">
+      <noscript>
+        <section class="section tone-ivory"><div class="wrap"><p>The menu needs JavaScript to display. Please turn it on, or contact us once our details are confirmed.</p></div></section>
+      </noscript>
+    </div>
+
+    <!-- Before you order -->
+    <section class="section tone-green visit" aria-labelledby="menu-info-title">
+      <div class="wrap">
+        <div class="grid">
+          <h2 id="menu-info-title">Before you order.</h2>
+          <dl>
+            <div class="visit__row">
+              <dt>Allergies and diets</dt>
+              <dd><p>Allergen and dietary information will be listed here once the menu is final.</p></dd>
+              <dd><span class="tbc">To be added</span></dd>
+            </div>
+            <div class="visit__row">
+              <dt>Takeaway</dt>
+              <dd><p>The menu will be available to take away.</p></dd>
+              <dd><span class="tbc">Details to be confirmed</span></dd>
+            </div>
+            <div class="visit__row">
+              <dt>Online ordering</dt>
+              <dd><p>Planned for a later stage. Nothing can be ordered on this site yet.</p></dd>
+              <dd><span class="tbc">Not available yet</span> <a class="btn btn--line" data-feature="ordering" href="#" hidden>Order online</a></dd>
+            </div>
+            <div class="visit__row">
+              <dt>Sweets</dt>
+              <dd><p>Indian sweets to take home have their own page.</p></dd>
+              <dd><a class="link" href="sweets.html">Mayur Mithai</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER:START -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="Mayur Foods, home">
+            <svg class="mark" viewBox="0 0 32 44" aria-hidden="true" focusable="false">
+              <ellipse cx="16" cy="22" rx="14" ry="20" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <ellipse cx="16" cy="22" rx="8.5" ry="12.5" fill="currentColor"/>
+              <ellipse cx="16" cy="22" rx="3.6" ry="5.8" fill="#6b1e2e"/>
+            </svg>
+            <span class="brand__name">Mayur<small>Foods</small></span>
+          </a>
+          <p>Two traditions. One table. Nepalese and Indian food and sweets, coming to Alpharetta, Georgia.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Footer">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="sweets.html">Mayur Mithai</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer__info">
+          <h2>Visit</h2>
+          <ul>
+            <li>Alpharetta, Georgia</li>
+            <li><span class="tbc">Address to be confirmed</span></li>
+            <li><span class="tbc">Social links to be added</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <p>&copy; <span data-year>2026</span> Mayur Foods</p>
+        <p>Menu, prices, address and hours are placeholders until confirmed.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- FOOTER:END -->
+</body>
+</html>
